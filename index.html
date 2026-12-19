@@ -3,9 +3,59 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sea Star Marine Solutions — Embarcación de apoyo lista 5ª en Canarias y toda España</title>
-<meta name="description" content="Sea Star Marine Solutions, división de servicios marítimos técnicos de Radikal Jetski S.L. Embarcación semirrígida lista 5ª de 6 metros en Tenerife para oceanografía costera, cartografía náutica y trabajos portuarios. Viaja en su propio remolque: cobertura en todo el territorio nacional.">
+<title>Oceanografía costera y survey en Canarias — Sea Star Marine Solutions | Embarcación lista 5ª</title>
+<meta name="description" content="Sea Star Marine Solutions (Radikal Jetski S.L.): embarcación de apoyo lista 5ª de 6 m en Tenerife para oceanografía costera, survey e hidrografía, cartografía náutica, sondeos de emisarios submarinos y trabajos portuarios. Puesto de survey, carrete de instrumentación y mástil de transductor y GPS. Viaja en su propio remolque: Canarias y toda España.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://seastarmarine.net/">
+<link rel="alternate" hreflang="es" href="https://seastarmarine.net/">
+<link rel="alternate" hreflang="en" href="https://seastarmarine.net/en/">
+<link rel="alternate" hreflang="x-default" href="https://seastarmarine.net/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sea Star Marine Solutions">
+<meta property="og:title" content="Sea Star Marine Solutions — Oceanografía costera y survey en Canarias">
+<meta property="og:description" content="Embarcación de apoyo lista 5ª de 6 m en Tenerife para oceanografía costera, survey, cartografía náutica y trabajos portuarios. Cobertura en todo el territorio nacional.">
+<meta property="og:url" content="https://seastarmarine.net/">
+<meta property="og:image" content="https://seastarmarine.net/img/patron-carrete.jpg">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sea Star Marine Solutions — Oceanografía costera y survey en Canarias">
+<meta name="twitter:description" content="Embarcación de apoyo lista 5ª en Tenerife para oceanografía costera, survey e hidrografía, cartografía náutica y trabajos portuarios.">
+<meta name="twitter:image" content="https://seastarmarine.net/img/patron-carrete.jpg">
 <link rel="icon" type="image/png" href="img/logo-seastar.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Sea Star Marine Solutions",
+  "url": "https://seastarmarine.net/",
+  "logo": "https://seastarmarine.net/img/logo-seastar.png",
+  "image": "https://seastarmarine.net/img/patron-carrete.jpg",
+  "description": "Embarcación de apoyo lista 5ª de 6 metros en Tenerife para oceanografía costera, survey e hidrografía, cartografía náutica, sondeos de emisarios submarinos y trabajos portuarios. División de servicios marítimos técnicos de Radikal Jetski S.L.",
+  "telephone": "+34672524400",
+  "email": "daniseastar@gmail.com",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "C/ Las Cancelas 3, Armeñime",
+    "addressLocality": "Adeje",
+    "postalCode": "38678",
+    "addressRegion": "Santa Cruz de Tenerife",
+    "addressCountry": "ES"
+  },
+  "areaServed": ["Islas Canarias", "España"],
+  "parentOrganization": { "@type": "Organization", "name": "Radikal Jetski S.L." },
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Apoyo a campañas de oceanografía costera" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Survey e hidrografía costera y cartografía náutica" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Recogida de muestras y mediciones físico-químicas" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sondeos de emisarios submarinos" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Asistencia a buzos y equipos técnicos" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transporte de personal técnico e instrumentación científica" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Asistencia en trabajos portuarios" } }
+  ]
+}
+</script>
 <style>
   :root{
     --navy:#0a2438;
@@ -72,6 +122,12 @@
   .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:2px solid rgba(255,255,255,.75)}
   .btn-ghost:hover{background:rgba(255,255,255,.18)}
   .btn svg{width:17px;height:17px;flex:none}
+  .lang{display:flex;gap:4px;align-items:center}
+  .lang a{
+    text-decoration:none;font-weight:700;font-size:.82rem;color:var(--muted);
+    border:1px solid var(--line);border-radius:999px;padding:5px 11px;line-height:1;
+  }
+  .lang a.active{background:var(--navy);color:#fff;border-color:var(--navy)}
 
   /* ---------- Hero ---------- */
   .hero{
@@ -80,7 +136,7 @@
   }
   .hero-bg{
     position:absolute;inset:0;
-    background:url("img/hero-zodiac.jpg") center 38%/cover no-repeat;
+    background:url("img/patron-carrete.jpg") center 30%/cover no-repeat;
   }
   .hero-bg::after{
     content:"";position:absolute;inset:0;
@@ -298,6 +354,10 @@
       <a href="#galeria">Galería</a>
       <a href="#contacto">Contacto</a>
     </nav>
+    <div class="lang" aria-label="Idioma / Language">
+      <a class="active" href="/" hreflang="es">ES</a>
+      <a href="/en/" hreflang="en">EN</a>
+    </div>
     <a class="btn btn-call" href="tel:+34672524400">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
       +34 672 524 400
@@ -346,14 +406,14 @@
     <div class="section-head">
       <p class="eyebrow">Servicios</p>
       <h2 class="section-title">Servicios que podemos cubrir</h2>
-      <p class="section-sub">Apoyo técnico en el mar para oceanografía, cartografía náutica y servicios costeros especializados, con base operativa en Tenerife y amplio conocimiento de las condiciones marítimas locales.</p>
+      <p class="section-sub">Apoyo técnico en el mar para oceanografía, survey, cartografía náutica y servicios costeros especializados, con base operativa en Tenerife y amplio conocimiento de las condiciones marítimas locales.</p>
     </div>
     <ul class="services">
       <li>Apoyo a campañas de oceanografía costera</li>
       <li>Recogida de muestras y mediciones físico-químicas</li>
       <li>Asistencia a buzos y equipos técnicos</li>
       <li>Soporte en sondeos de emisarios submarinos</li>
-      <li>Campañas de cartografía náutica y mapping costero</li>
+      <li>Campañas de cartografía náutica, survey hidrográfico y mapping costero</li>
       <li>Transporte de personal técnico e instrumentación científica</li>
       <li>Asistencia en trabajos portuarios eventuales</li>
     </ul>
